@@ -1,0 +1,14 @@
+c:\Users\padel\Desktop\algorai\LAB3\bin\Debug\net9.0\LAB3.exe
+C:\Users\padel\Desktop\algorai\LAB3\bin\Debug\net9.0\LAB3.deps.json
+C:\Users\padel\Desktop\algorai\LAB3\bin\Debug\net9.0\LAB3.runtimeconfig.json
+c:\Users\padel\Desktop\algorai\LAB3\bin\Debug\net9.0\LAB3.dll
+c:\Users\padel\Desktop\algorai\LAB3\bin\Debug\net9.0\LAB3.pdb
+c:\Users\padel\Desktop\algorai\LAB3\obj\Debug\net9.0\LAB3.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\padel\Desktop\algorai\LAB3\obj\Debug\net9.0\LAB3.AssemblyInfoInputs.cache
+c:\Users\padel\Desktop\algorai\LAB3\obj\Debug\net9.0\LAB3.AssemblyInfo.cs
+c:\Users\padel\Desktop\algorai\LAB3\obj\Debug\net9.0\LAB3.csproj.CoreCompileInputs.cache
+c:\Users\padel\Desktop\algorai\LAB3\obj\Debug\net9.0\LAB3.dll
+c:\Users\padel\Desktop\algorai\LAB3\obj\Debug\net9.0\refint\LAB3.dll
+c:\Users\padel\Desktop\algorai\LAB3\obj\Debug\net9.0\LAB3.pdb
+C:\Users\padel\Desktop\algorai\LAB3\obj\Debug\net9.0\LAB3.genruntimeconfig.cache
+C:\Users\padel\Desktop\algorai\LAB3\obj\Debug\net9.0\ref\LAB3.dll

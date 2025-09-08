@@ -1,0 +1,14 @@
+C:\Users\padel\Desktop\algorai\LAB3-2\Matrix\bin\Debug\net9.0\Matrix.exe
+C:\Users\padel\Desktop\algorai\LAB3-2\Matrix\bin\Debug\net9.0\Matrix.deps.json
+C:\Users\padel\Desktop\algorai\LAB3-2\Matrix\bin\Debug\net9.0\Matrix.runtimeconfig.json
+C:\Users\padel\Desktop\algorai\LAB3-2\Matrix\bin\Debug\net9.0\Matrix.dll
+C:\Users\padel\Desktop\algorai\LAB3-2\Matrix\bin\Debug\net9.0\Matrix.pdb
+C:\Users\padel\Desktop\algorai\LAB3-2\Matrix\obj\Debug\net9.0\Matrix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\padel\Desktop\algorai\LAB3-2\Matrix\obj\Debug\net9.0\Matrix.AssemblyInfoInputs.cache
+C:\Users\padel\Desktop\algorai\LAB3-2\Matrix\obj\Debug\net9.0\Matrix.AssemblyInfo.cs
+C:\Users\padel\Desktop\algorai\LAB3-2\Matrix\obj\Debug\net9.0\Matrix.csproj.CoreCompileInputs.cache
+C:\Users\padel\Desktop\algorai\LAB3-2\Matrix\obj\Debug\net9.0\Matrix.dll
+C:\Users\padel\Desktop\algorai\LAB3-2\Matrix\obj\Debug\net9.0\refint\Matrix.dll
+C:\Users\padel\Desktop\algorai\LAB3-2\Matrix\obj\Debug\net9.0\Matrix.pdb
+C:\Users\padel\Desktop\algorai\LAB3-2\Matrix\obj\Debug\net9.0\Matrix.genruntimeconfig.cache
+C:\Users\padel\Desktop\algorai\LAB3-2\Matrix\obj\Debug\net9.0\ref\Matrix.dll
